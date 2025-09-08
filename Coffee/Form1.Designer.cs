@@ -171,8 +171,7 @@
             this.cb_cstype.Items.AddRange(new object[] {
             "Regular",
             "Student",
-            "Person With Disability",
-            "Senior Citizen"});
+            "VIP"});
             this.cb_cstype.Location = new System.Drawing.Point(148, 256);
             this.cb_cstype.Name = "cb_cstype";
             this.cb_cstype.Size = new System.Drawing.Size(390, 24);
